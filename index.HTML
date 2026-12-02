@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sog‘lom turmush tarzi</title>
+    <style>
+        /* Umumiy uslublar va yashil rang gammasi */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #e8f5e9; /* Ochiq yashil fon */
+            color: #1b5e20;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #c8e6c9;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            color: #1b5e20; /* To‘q yashil sarlavha */
+            font-size: 2.2rem;
+        }
+
+        /* Kartalar uchun Flex konteyner */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Har bir karta dizayni */
+        .card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(27, 94, 32, 0.1);
+            flex: 1 1 calc(33.333% - 20px); /* Kompyuterda 3 ta ustun */
+            min-width: 300px;
+            border-top: 5px solid #2e7d32;
+        }
+
+        .card h2 {
+            color: #1b5e20; /* To‘q yashil sarlavha */
+            margin-bottom: 15px;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 8px;
+        }
+
+        /* Kun tartibi jadvali */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #c8e6c9;
+        }
+
+        th {
+            background-color: #2e7d32;
+            color: #ffffff;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f8e9;
+        }
+
+        /* Foydali maslahatlar ro‘yxati */
+        .tips-list {
+            list-style-type: none; /* Standart belgini o‘chirish */
+            padding-left: 5px;
+        }
+
+        .tips-list li {
+            margin-bottom: 14px; /* Ro‘yxat bandlari orasida margin */
+            padding-left: 25px;
+            position: relative;
+        }
+
+        /* Ro‘yxat belgisini (list-style) o‘zgartirish */
+        .tips-list li::before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* “Natijalarim” formasi */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #1b5e20;
+        }
+
+        input[type="date"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #81c784;
+            border-radius: 5px;
+            background-color: #f9fbe7;
+            color: #1b5e20;
+        }
+
+        .checkbox-group label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1b5e20;
+        }
+
+        /* @media bilan telefonda bitta ustun qilish */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .card {
+                flex: 1 1 100%;
+                min-width: 100%;
+            }
+
+            header h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sog‘lom turmush tarzi</h1>
+        <p>Har kungi kichik odatlar — katta salomatlik garovi!</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- 1-karta: Kun tartibi jadvali -->
+        <section class="card">
+            <h2>Kun tartibi</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Soat</th>
+                        <th>Mashg‘ulot</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>06:30</td>
+                        <td>Uyg‘onish va 1 stakan iliq suv ichish</td>
+                    </tr>
+                    <tr>
+                        <td>06:45</td>
+                        <td>Ertalabki badantarbiya va yugurish</td>
+                    </tr>
+                    <tr>
+                        <td>07:30</td>
+                        <td>Foydali va to‘yimli nonushta</td>
+                    </tr>
+                    <tr>
+                        <td>13:00</td>
+                        <td>Tushlik va 15 daqiqa piyoda sayr</td>
+                    </tr>
+                    <tr>
+                        <td>18:00</td>
+                        <td>Sport zali yoki suzish mashg‘uloti</td>
+                    </tr>
+                    <tr>
+                        <td>19:30</td>
+                        <td>Yengil kechki ovqat</td>
+                    </tr>
+                    <tr>
+                        <td>22:30</td>
+                        <td>Kitob mutolaasi va uyquga tayyorgarlik</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2-karta: Foydali maslahatlar -->
+        <section class="card">
+            <h2>Foydali maslahatlar</h2>
+            <ul class="tips-list">
+                <li>Kuniga kamida 2 litr toza ichimlik suvi iching.</li>
+                <li>Har kuni kamida 8 000 – 10 000 qadam piyoda yuring.</li>
+                <li>Ratsioningizga ko‘proq yangi meva va sabzavotlarni qo‘shing.</li>
+                <li>Shakarli gazlangan ichimliklar va fast-fuddan voz keching.</li>
+                <li>Sutkasiga 7-8 soat sifatli va tinch uxlashga harakat qiling.</li>
+                <li>Har soatda kompyuterdan uzoqlashib, ko‘z va tana mashqlarini bajaring.</li>
+            </ul>
+        </section>
+
+        <!-- 3-karta: Natijalarim formasi -->
+        <section class="card">
+            <h2>Natijalarim</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="sana">Sana:</label>
+                    <input type="date" id="sana" name="sana" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="qadamlar">Qadamlar soni:</label>
+                    <input type="number" id="qadamlar" name="qadamlar" placeholder="Masalan: 8500" min="0" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>Mashg‘ulot turi:</label>
+                    <label><input type="checkbox" name="mashgulot" value="yugurish"> Yugurish</label>
+                    <label><input type="checkbox" name="mashgulot" value="suzish"> Suzish</label>
+                    <label><input type="checkbox" name="mashgulot" value="fitnes"> Fitnes</label>
+                    <label><input type="checkbox" name="mashgulot" value="yoga"> Yoga</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="izoh">Izoh:</label>
+                    <textarea id="izoh" name="izoh" rows="3" placeholder="Bugungi kayfiyat va natijalar haqida qisqacha yozing..."></textarea>
+                </div>
+
+                <button type="submit">Natijani saqlash</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
